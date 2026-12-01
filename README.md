@@ -28,6 +28,10 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/architecture/architecture-dark.svg"><img src="docs/assets/architecture/architecture-light.svg" alt="Pocus 온디바이스 집중 판정 · 웹뷰 동기화 아키텍처" width="920"/></picture>
 
+## 도메인 흐름과 프라이버시 경계
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/architecture/domain-flow-dark.png"><img src="docs/assets/architecture/domain-flow-light.png" alt="Pocus 4단계 사진 퍼즐 세션 흐름과 온디바이스 프라이버시 경계" width="960"/></picture>
+
 ## 주요 설계 결정과 트레이드오프
 
 ### 1. 영상 스트리밍 대신 온디바이스 MediaPipe 판정 + 상태 Heartbeat
