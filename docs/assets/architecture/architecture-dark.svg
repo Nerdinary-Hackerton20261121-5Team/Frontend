@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 252" width="920" height="252" role="img">
+  <title>Pocus 온디바이스 집중 판정 · 웹뷰 동기화 아키텍처</title>
+  <desc>MediaPipe가 브라우저 기기 내에서 얼굴과 자세를 판정해 영상 없이 상태만 전송하고, Capacitor 웹뷰와 세션 API가 9조각 사진 퍼즐을 동기화하는 구조</desc>
+  <defs>
+    <pattern id="dots-pocus-dark" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#21262d" />
+    </pattern>
+    <marker id="arr-acc-pocus-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 1 L9 5 L0 9 z" fill="#818cf8" />
+    </marker>
+    <marker id="arr-base-pocus-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 1 L9 5 L0 9 z" fill="#6e7681" />
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="919" height="251" rx="18" fill="#0d1117" stroke="#30363d" />
+  <rect x="1" y="1" width="918" height="250" rx="17" fill="url(#dots-pocus-dark)" />
+  <rect x="18" y="18" width="248" height="216" rx="14" fill="#161b22" fill-opacity="0.78" stroke="#30363d" stroke-dasharray="4 4" />
+  <text x="34" y="41" fill="#8b949e" font-size="11" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">ON-DEVICE VISION</text>
+  <rect x="326" y="18" width="268" height="216" rx="14" fill="#161b22" fill-opacity="0.78" stroke="#30363d" stroke-dasharray="4 4" />
+  <text x="342" y="41" fill="#8b949e" font-size="11" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">WEB APP &amp; WEBVIEW</text>
+  <rect x="654" y="18" width="248" height="216" rx="14" fill="#161b22" fill-opacity="0.78" stroke="#30363d" stroke-dasharray="4 4" />
+  <text x="670" y="41" fill="#8b949e" font-size="11" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">SESSION BACKEND</text>
+  <path d="M 248 136 L 344 136" fill="none" stroke="#818cf8" stroke-width="2.2" marker-end="url(#arr-acc-pocus-dark)" />
+  <rect x="271.5" y="110" width="49" height="20" rx="6" fill="#161b22" stroke="#30363d" />
+  <text x="296" y="123.5" text-anchor="middle" fill="#c9d1d9" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">State</text>
+  <path d="M 576 136 L 672 136" fill="none" stroke="#818cf8" stroke-width="2.2" marker-end="url(#arr-acc-pocus-dark)" />
+  <rect x="599.5" y="110" width="49" height="20" rx="6" fill="#161b22" stroke="#30363d" />
+  <text x="624" y="123.5" text-anchor="middle" fill="#c9d1d9" font-size="10.5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">HTTPS</text>
+  <rect x="36" y="64" width="212" height="144" rx="14" fill="#161b22" stroke="#8b949e" stroke-width="1.3" />
+  <text x="52" y="88" fill="#8b949e" font-size="11" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">MediaPipe · Privacy</text>
+  <text x="52" y="111" fill="#f0f6fc" font-size="15" font-weight="800" font-family="-apple-system, BlinkMacSystemFont, &quot;Pretendard&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Segoe UI&quot;, sans-serif">기기 내 집중 판정</text>
+  <text x="52" y="133" fill="#b1bac4" font-size="12" font-family="-apple-system, BlinkMacSystemFont, &quot;Pretendard&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Segoe UI&quot;, sans-serif">얼굴 · 자세 로컬 추적</text>
+  <text x="52" y="152" fill="#b1bac4" font-size="12" font-family="-apple-system, BlinkMacSystemFont, &quot;Pretendard&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Segoe UI&quot;, sans-serif">영상 미전송 (상태만)</text>
+  <text x="52" y="171" fill="#b1bac4" font-size="12" font-family="-apple-system, BlinkMacSystemFont, &quot;Pretendard&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Segoe UI&quot;, sans-serif">자리비움 자동 감지</text>
+  <rect x="344" y="64" width="232" height="144" rx="14" fill="#191c42" stroke="#6366f1" stroke-width="1.8" />
+  <text x="360" y="88" fill="#818cf8" font-size="11" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">React · Capacitor</text>
+  <text x="360" y="111" fill="#f0f6fc" font-size="15" font-weight="800" font-family="-apple-system, BlinkMacSystemFont, &quot;Pretendard&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Segoe UI&quot;, sans-serif">세션 동기화 · 퍼즐 UI</text>
+  <text x="360" y="133" fill="#b1bac4" font-size="12" font-family="-apple-system, BlinkMacSystemFont, &quot;Pretendard&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Segoe UI&quot;, sans-serif">상태 Heartbeat 전송</text>
+  <text x="360" y="152" fill="#b1bac4" font-size="12" font-family="-apple-system, BlinkMacSystemFont, &quot;Pretendard&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Segoe UI&quot;, sans-serif">WakeLock 화면 유지</text>
+  <text x="360" y="171" fill="#b1bac4" font-size="12" font-family="-apple-system, BlinkMacSystemFont, &quot;Pretendard&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Segoe UI&quot;, sans-serif">웹 배포 즉시 APK 반영</text>
+  <rect x="672" y="64" width="212" height="144" rx="14" fill="#161b22" stroke="#8b949e" stroke-width="1.3" />
+  <text x="688" y="88" fill="#8b949e" font-size="11" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">REST · Argo CD</text>
+  <text x="688" y="111" fill="#f0f6fc" font-size="15" font-weight="800" font-family="-apple-system, BlinkMacSystemFont, &quot;Pretendard&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Segoe UI&quot;, sans-serif">방 · 퍼즐 세션 API</text>
+  <text x="688" y="133" fill="#b1bac4" font-size="12" font-family="-apple-system, BlinkMacSystemFont, &quot;Pretendard&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Segoe UI&quot;, sans-serif">초대 코드 · 방 입장</text>
+  <text x="688" y="152" fill="#b1bac4" font-size="12" font-family="-apple-system, BlinkMacSystemFont, &quot;Pretendard&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Segoe UI&quot;, sans-serif">집중 시간 누적 집계</text>
+  <text x="688" y="171" fill="#b1bac4" font-size="12" font-family="-apple-system, BlinkMacSystemFont, &quot;Pretendard&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Segoe UI&quot;, sans-serif">사진 퍼즐 조립 · 결과</text>
+</svg>
