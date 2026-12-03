@@ -26,11 +26,21 @@
 
 브라우저 안에서만 MediaPipe로 얼굴과 자세를 판정해 영상 프레임은 단 한 장도 외부로 보내지 않습니다. 상태만 Heartbeat로 전송하고, APK는 운영 URL을 WebView로 열어 웹 배포 즉시 반영됩니다.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/architecture/architecture-dark.svg"><img src="docs/assets/architecture/architecture-light.svg" alt="Pocus 온디바이스 집중 판정 · 웹뷰 동기화 아키텍처" width="920"/></picture>
+```mermaid
+flowchart LR
+  Device["모바일 WebView APK / 웹<br/>온디바이스 MediaPipe 얼굴·자세 판정<br/>(영상 프레임 미전송)"] -->|"상태 Heartbeat · 3초/변경 즉시"| Server["Pocus 백엔드<br/>세션 · 시간 집계 · 보드 동기화"]
+  Server --> Board["실시간 보드 · 퍼즐 조립<br/>공유 blurRatio 공식 (limits.ts)"]
+  GitHub["GitHub Actions -> Argo CD"] -.->|웹 배포 즉시 반영| Device
+```
 
 ## 도메인 흐름과 프라이버시 경계
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="docs/assets/architecture/domain-flow-dark.png"><img src="docs/assets/architecture/domain-flow-light.png" alt="Pocus 4단계 사진 퍼즐 세션 흐름과 온디바이스 프라이버시 경계" width="960"/></picture>
+```mermaid
+flowchart LR
+  S1["1. 방 만들기<br/>사진 · 인원(4~6명) · 목표 시간"] --> S2["2. 코드 입장<br/>X-Participant-Token (무로그인)"]
+  S2 --> S3["3. 온디바이스 집중<br/>로컬 판정 -> Heartbeat -> 조각 선명화"]
+  S3 --> S4["4. 퍼즐 완성 · 공유<br/>조각 맞추기 -> 결과 카드"]
+```
 
 ## 주요 설계 결정과 트레이드오프
 
